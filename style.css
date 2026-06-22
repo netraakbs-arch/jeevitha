@@ -1,0 +1,73 @@
+body {
+    font-family: Verdana, sans-serif;
+    background: #dfe6e9;
+    margin: 0;
+    padding: 20px;
+}
+
+.app {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.task-input input {
+    flex: 1;
+    padding: 10px;
+}
+
+.task-input button {
+    padding: 10px;
+}
+
+.filters {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.filters button {
+    padding: 8px 12px;
+    margin: 0 5px;
+}
+
+.active {
+    background: #0984e3;
+    color: white;
+}
+
+#tasks {
+    list-style: none;
+    padding: 0;
+}
+
+.task-item {
+    background: #f1f2f6;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.actions {
+    margin-top: 8px;
+}
+
+.actions button {
+    margin-right: 5px;
+}
